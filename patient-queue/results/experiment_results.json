@@ -1,0 +1,500 @@
+{
+  "generatedAt": "2026-05-03T00:40:06.168Z",
+  "baseline": {
+    "patientCount": 8,
+    "providerCount": 2,
+    "metrics": [
+      {
+        "strategy": "fcfs",
+        "averageWaitTime": 16,
+        "highPriorityWaitTime": 18,
+        "throughput": 8,
+        "providerUtilization": 97.74
+      },
+      {
+        "strategy": "urgency",
+        "averageWaitTime": 26.88,
+        "highPriorityWaitTime": 7,
+        "throughput": 8,
+        "providerUtilization": 87.84
+      },
+      {
+        "strategy": "prototype",
+        "averageWaitTime": 25.13,
+        "highPriorityWaitTime": 8.5,
+        "throughput": 8,
+        "providerUtilization": 87.84
+      }
+    ],
+    "rankedOrders": [
+      {
+        "strategy": "fcfs",
+        "rankedPatients": [
+          {
+            "name": "P01",
+            "urgencyScore": 2,
+            "expectedConsultationDuration": 15,
+            "predictedWaitTime": 10,
+            "visitType": "general",
+            "arrivalMinute": 0,
+            "checkInTime": "2026-05-01T09:00:00.000Z",
+            "queueLengthAtArrival": 0,
+            "assignedProvider": "",
+            "priorityScore": 0
+          },
+          {
+            "name": "P02",
+            "urgencyScore": 5,
+            "expectedConsultationDuration": 20,
+            "predictedWaitTime": 18,
+            "visitType": "acute",
+            "arrivalMinute": 3,
+            "checkInTime": "2026-05-01T09:03:00.000Z",
+            "queueLengthAtArrival": 1,
+            "assignedProvider": "",
+            "priorityScore": 0
+          },
+          {
+            "name": "P03",
+            "urgencyScore": 3,
+            "expectedConsultationDuration": 12,
+            "predictedWaitTime": 16,
+            "visitType": "follow-up",
+            "arrivalMinute": 5,
+            "checkInTime": "2026-05-01T09:05:00.000Z",
+            "queueLengthAtArrival": 2,
+            "assignedProvider": "",
+            "priorityScore": 0
+          },
+          {
+            "name": "P04",
+            "urgencyScore": 4,
+            "expectedConsultationDuration": 25,
+            "predictedWaitTime": 22,
+            "visitType": "acute",
+            "arrivalMinute": 8,
+            "checkInTime": "2026-05-01T09:08:00.000Z",
+            "queueLengthAtArrival": 3,
+            "assignedProvider": "",
+            "priorityScore": 0
+          },
+          {
+            "name": "P05",
+            "urgencyScore": 1,
+            "expectedConsultationDuration": 10,
+            "predictedWaitTime": 20,
+            "visitType": "general",
+            "arrivalMinute": 11,
+            "checkInTime": "2026-05-01T09:11:00.000Z",
+            "queueLengthAtArrival": 4,
+            "assignedProvider": "",
+            "priorityScore": 0
+          },
+          {
+            "name": "P06",
+            "urgencyScore": 5,
+            "expectedConsultationDuration": 18,
+            "predictedWaitTime": 26,
+            "visitType": "acute",
+            "arrivalMinute": 15,
+            "checkInTime": "2026-05-01T09:15:00.000Z",
+            "queueLengthAtArrival": 5,
+            "assignedProvider": "",
+            "priorityScore": 0
+          },
+          {
+            "name": "P07",
+            "urgencyScore": 2,
+            "expectedConsultationDuration": 14,
+            "predictedWaitTime": 24,
+            "visitType": "general",
+            "arrivalMinute": 18,
+            "checkInTime": "2026-05-01T09:18:00.000Z",
+            "queueLengthAtArrival": 6,
+            "assignedProvider": "",
+            "priorityScore": 0
+          },
+          {
+            "name": "P08",
+            "urgencyScore": 4,
+            "expectedConsultationDuration": 16,
+            "predictedWaitTime": 28,
+            "visitType": "follow-up",
+            "arrivalMinute": 20,
+            "checkInTime": "2026-05-01T09:20:00.000Z",
+            "queueLengthAtArrival": 7,
+            "assignedProvider": "",
+            "priorityScore": 0
+          }
+        ]
+      },
+      {
+        "strategy": "urgency",
+        "rankedPatients": [
+          {
+            "name": "P02",
+            "urgencyScore": 5,
+            "expectedConsultationDuration": 20,
+            "predictedWaitTime": 18,
+            "visitType": "acute",
+            "arrivalMinute": 3,
+            "checkInTime": "2026-05-01T09:03:00.000Z",
+            "queueLengthAtArrival": 1,
+            "assignedProvider": "",
+            "priorityScore": 5
+          },
+          {
+            "name": "P06",
+            "urgencyScore": 5,
+            "expectedConsultationDuration": 18,
+            "predictedWaitTime": 26,
+            "visitType": "acute",
+            "arrivalMinute": 15,
+            "checkInTime": "2026-05-01T09:15:00.000Z",
+            "queueLengthAtArrival": 5,
+            "assignedProvider": "",
+            "priorityScore": 5
+          },
+          {
+            "name": "P04",
+            "urgencyScore": 4,
+            "expectedConsultationDuration": 25,
+            "predictedWaitTime": 22,
+            "visitType": "acute",
+            "arrivalMinute": 8,
+            "checkInTime": "2026-05-01T09:08:00.000Z",
+            "queueLengthAtArrival": 3,
+            "assignedProvider": "",
+            "priorityScore": 4
+          },
+          {
+            "name": "P08",
+            "urgencyScore": 4,
+            "expectedConsultationDuration": 16,
+            "predictedWaitTime": 28,
+            "visitType": "follow-up",
+            "arrivalMinute": 20,
+            "checkInTime": "2026-05-01T09:20:00.000Z",
+            "queueLengthAtArrival": 7,
+            "assignedProvider": "",
+            "priorityScore": 4
+          },
+          {
+            "name": "P03",
+            "urgencyScore": 3,
+            "expectedConsultationDuration": 12,
+            "predictedWaitTime": 16,
+            "visitType": "follow-up",
+            "arrivalMinute": 5,
+            "checkInTime": "2026-05-01T09:05:00.000Z",
+            "queueLengthAtArrival": 2,
+            "assignedProvider": "",
+            "priorityScore": 3
+          },
+          {
+            "name": "P01",
+            "urgencyScore": 2,
+            "expectedConsultationDuration": 15,
+            "predictedWaitTime": 10,
+            "visitType": "general",
+            "arrivalMinute": 0,
+            "checkInTime": "2026-05-01T09:00:00.000Z",
+            "queueLengthAtArrival": 0,
+            "assignedProvider": "",
+            "priorityScore": 2
+          },
+          {
+            "name": "P07",
+            "urgencyScore": 2,
+            "expectedConsultationDuration": 14,
+            "predictedWaitTime": 24,
+            "visitType": "general",
+            "arrivalMinute": 18,
+            "checkInTime": "2026-05-01T09:18:00.000Z",
+            "queueLengthAtArrival": 6,
+            "assignedProvider": "",
+            "priorityScore": 2
+          },
+          {
+            "name": "P05",
+            "urgencyScore": 1,
+            "expectedConsultationDuration": 10,
+            "predictedWaitTime": 20,
+            "visitType": "general",
+            "arrivalMinute": 11,
+            "checkInTime": "2026-05-01T09:11:00.000Z",
+            "queueLengthAtArrival": 4,
+            "assignedProvider": "",
+            "priorityScore": 1
+          }
+        ]
+      },
+      {
+        "strategy": "prototype",
+        "rankedPatients": [
+          {
+            "name": "P06",
+            "urgencyScore": 5,
+            "expectedConsultationDuration": 18,
+            "predictedWaitTime": 26,
+            "visitType": "acute",
+            "arrivalMinute": 15,
+            "checkInTime": "2026-05-01T09:15:00.000Z",
+            "queueLengthAtArrival": 5,
+            "priorityScore": 18,
+            "assignedProvider": "Provider 1",
+            "recommendationReason": "urgency score 5, predicted wait 26.0 minutes, queue pressure 8, Provider 1 has load 1"
+          },
+          {
+            "name": "P02",
+            "urgencyScore": 5,
+            "expectedConsultationDuration": 20,
+            "predictedWaitTime": 18,
+            "visitType": "acute",
+            "arrivalMinute": 3,
+            "checkInTime": "2026-05-01T09:03:00.000Z",
+            "queueLengthAtArrival": 1,
+            "priorityScore": 16.533333333333335,
+            "assignedProvider": "Provider 2",
+            "recommendationReason": "urgency score 5, predicted wait 18.0 minutes, queue pressure 8, Provider 2 has load 1"
+          },
+          {
+            "name": "P08",
+            "urgencyScore": 4,
+            "expectedConsultationDuration": 16,
+            "predictedWaitTime": 28,
+            "visitType": "follow-up",
+            "arrivalMinute": 20,
+            "checkInTime": "2026-05-01T09:20:00.000Z",
+            "queueLengthAtArrival": 7,
+            "priorityScore": 15.86666666666667,
+            "assignedProvider": "Provider 1",
+            "recommendationReason": "urgency score 4, predicted wait 28.0 minutes, queue pressure 8, Provider 1 has load 2"
+          },
+          {
+            "name": "P03",
+            "urgencyScore": 3,
+            "expectedConsultationDuration": 12,
+            "predictedWaitTime": 16,
+            "visitType": "follow-up",
+            "arrivalMinute": 5,
+            "checkInTime": "2026-05-01T09:05:00.000Z",
+            "queueLengthAtArrival": 2,
+            "priorityScore": 13,
+            "assignedProvider": "Provider 2",
+            "recommendationReason": "urgency score 3, predicted wait 16.0 minutes, queue pressure 8, Provider 2 has load 2"
+          },
+          {
+            "name": "P04",
+            "urgencyScore": 4,
+            "expectedConsultationDuration": 25,
+            "predictedWaitTime": 22,
+            "visitType": "acute",
+            "arrivalMinute": 8,
+            "checkInTime": "2026-05-01T09:08:00.000Z",
+            "queueLengthAtArrival": 3,
+            "priorityScore": 12.266666666666667,
+            "assignedProvider": "Provider 1",
+            "recommendationReason": "urgency score 4, predicted wait 22.0 minutes, queue pressure 8, Provider 1 has load 3"
+          },
+          {
+            "name": "P07",
+            "urgencyScore": 2,
+            "expectedConsultationDuration": 14,
+            "predictedWaitTime": 24,
+            "visitType": "general",
+            "arrivalMinute": 18,
+            "checkInTime": "2026-05-01T09:18:00.000Z",
+            "queueLengthAtArrival": 6,
+            "priorityScore": 10.133333333333333,
+            "assignedProvider": "Provider 2",
+            "recommendationReason": "urgency score 2, predicted wait 24.0 minutes, queue pressure 8, Provider 2 has load 3"
+          },
+          {
+            "name": "P01",
+            "urgencyScore": 2,
+            "expectedConsultationDuration": 15,
+            "predictedWaitTime": 10,
+            "visitType": "general",
+            "arrivalMinute": 0,
+            "checkInTime": "2026-05-01T09:00:00.000Z",
+            "queueLengthAtArrival": 0,
+            "priorityScore": 8.4,
+            "assignedProvider": "Provider 1",
+            "recommendationReason": "urgency score 2, predicted wait 10.0 minutes, queue pressure 8, Provider 1 has load 4"
+          },
+          {
+            "name": "P05",
+            "urgencyScore": 1,
+            "expectedConsultationDuration": 10,
+            "predictedWaitTime": 20,
+            "visitType": "general",
+            "arrivalMinute": 11,
+            "checkInTime": "2026-05-01T09:11:00.000Z",
+            "queueLengthAtArrival": 4,
+            "priorityScore": 8.066666666666666,
+            "assignedProvider": "Provider 2",
+            "recommendationReason": "urgency score 1, predicted wait 20.0 minutes, queue pressure 8, Provider 2 has load 4"
+          }
+        ]
+      }
+    ]
+  },
+  "loadComparison": [
+    {
+      "loadLevel": "low",
+      "patientCount": 4,
+      "strategy": "fcfs",
+      "averageWaitTime": 6.25,
+      "highPriorityWaitTime": 7.5,
+      "throughput": 4,
+      "providerUtilization": 96
+    },
+    {
+      "loadLevel": "low",
+      "patientCount": 4,
+      "strategy": "urgency",
+      "averageWaitTime": 12.75,
+      "highPriorityWaitTime": 0,
+      "throughput": 4,
+      "providerUtilization": 86.75
+    },
+    {
+      "loadLevel": "low",
+      "patientCount": 4,
+      "strategy": "prototype",
+      "averageWaitTime": 8,
+      "highPriorityWaitTime": 4.5,
+      "throughput": 4,
+      "providerUtilization": 90
+    },
+    {
+      "loadLevel": "moderate",
+      "patientCount": 8,
+      "strategy": "fcfs",
+      "averageWaitTime": 16,
+      "highPriorityWaitTime": 18,
+      "throughput": 8,
+      "providerUtilization": 97.74
+    },
+    {
+      "loadLevel": "moderate",
+      "patientCount": 8,
+      "strategy": "urgency",
+      "averageWaitTime": 26.88,
+      "highPriorityWaitTime": 7,
+      "throughput": 8,
+      "providerUtilization": 87.84
+    },
+    {
+      "loadLevel": "moderate",
+      "patientCount": 8,
+      "strategy": "prototype",
+      "averageWaitTime": 25.13,
+      "highPriorityWaitTime": 8.5,
+      "throughput": 8,
+      "providerUtilization": 87.84
+    },
+    {
+      "loadLevel": "high",
+      "patientCount": 12,
+      "strategy": "fcfs",
+      "averageWaitTime": 26.33,
+      "highPriorityWaitTime": 28,
+      "throughput": 12,
+      "providerUtilization": 98.46
+    },
+    {
+      "loadLevel": "high",
+      "patientCount": 12,
+      "strategy": "urgency",
+      "averageWaitTime": 38.75,
+      "highPriorityWaitTime": 11.17,
+      "throughput": 12,
+      "providerUtilization": 89.72
+    },
+    {
+      "loadLevel": "high",
+      "patientCount": 12,
+      "strategy": "prototype",
+      "averageWaitTime": 47,
+      "highPriorityWaitTime": 21.5,
+      "throughput": 12,
+      "providerUtilization": 82.05
+    }
+  ],
+  "providerComparison": [
+    {
+      "providerCount": 1,
+      "strategy": "fcfs",
+      "averageWaitTime": 48.13,
+      "highPriorityWaitTime": 53,
+      "throughput": 8,
+      "providerUtilization": 100
+    },
+    {
+      "providerCount": 1,
+      "strategy": "urgency",
+      "averageWaitTime": 57.63,
+      "highPriorityWaitTime": 21.75,
+      "throughput": 8,
+      "providerUtilization": 97.74
+    },
+    {
+      "providerCount": 1,
+      "strategy": "prototype",
+      "averageWaitTime": 66.5,
+      "highPriorityWaitTime": 34,
+      "throughput": 8,
+      "providerUtilization": 89.66
+    },
+    {
+      "providerCount": 2,
+      "strategy": "fcfs",
+      "averageWaitTime": 16,
+      "highPriorityWaitTime": 18,
+      "throughput": 8,
+      "providerUtilization": 97.74
+    },
+    {
+      "providerCount": 2,
+      "strategy": "urgency",
+      "averageWaitTime": 26.88,
+      "highPriorityWaitTime": 7,
+      "throughput": 8,
+      "providerUtilization": 87.84
+    },
+    {
+      "providerCount": 2,
+      "strategy": "prototype",
+      "averageWaitTime": 25.13,
+      "highPriorityWaitTime": 8.5,
+      "throughput": 8,
+      "providerUtilization": 87.84
+    },
+    {
+      "providerCount": 3,
+      "strategy": "fcfs",
+      "averageWaitTime": 6.25,
+      "highPriorityWaitTime": 8.75,
+      "throughput": 8,
+      "providerUtilization": 94.2
+    },
+    {
+      "providerCount": 3,
+      "strategy": "urgency",
+      "averageWaitTime": 14.88,
+      "highPriorityWaitTime": 0.75,
+      "throughput": 8,
+      "providerUtilization": 83.33
+    },
+    {
+      "providerCount": 3,
+      "strategy": "prototype",
+      "averageWaitTime": 16.75,
+      "highPriorityWaitTime": 6.25,
+      "throughput": 8,
+      "providerUtilization": 77.38
+    }
+  ]
+}

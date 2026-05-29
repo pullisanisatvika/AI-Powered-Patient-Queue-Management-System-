@@ -1,0 +1,9 @@
+rank,patient,urgencyScore,predictedWaitTime,priorityScore,assignedProvider
+1,P06,5,26,18.0,Provider 1
+2,P02,5,18,16.53,Provider 2
+3,P08,4,28,15.87,Provider 1
+4,P03,3,16,13.0,Provider 2
+5,P04,4,22,12.27,Provider 1
+6,P07,2,24,10.13,Provider 2
+7,P01,2,10,8.4,Provider 1
+8,P05,1,20,8.07,Provider 2

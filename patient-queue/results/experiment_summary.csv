@@ -1,0 +1,4 @@
+strategy,averageWaitTime,highPriorityWaitTime,throughput,providerUtilization
+fcfs,16,18,8,97.74
+urgency,26.88,7,8,87.84
+prototype,25.13,8.5,8,87.84
